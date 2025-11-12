@@ -56,3 +56,6 @@ My main reserach interests are in:
 
 ### Contributions
 - Explainability in AI for Robustness in Autonomous Control Systems ([NCUR 2024](https://docs.google.com/presentation/d/1abiGyxm9q_ssx62Rwv7IxBxLbVp93ye2ufKb90RqzZ8/edit#slide=id.g1f52f9af90e_1_64)), Advised by [Dr. Sumit Kumar Jha](https://sumitkumarjha.com)
+
+---
+> See License and Copyright details for this README [here](./LICENSE)
